@@ -12,7 +12,7 @@ import base64
 from io import StringIO
 
 # ===== CONFIGURATION =====
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = "API_KEY"
 MODEL_NAME = "mistralai/mistral-7b-instruct"
 
 # ===== SETUP =====
