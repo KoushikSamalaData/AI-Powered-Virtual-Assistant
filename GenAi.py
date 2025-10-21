@@ -625,7 +625,7 @@ def main():
     st.markdown(
         """
         <div style='text-align: center; color: #666; font-size: 0.9rem;'>
-        🤖 AI-Powered Virtual Assistant | Powered by Shyam |
+        🤖 AI-Powered Virtual Assistant | Powered by SAMALA KOUSHIK |
         Made with ❤️ using Streamlit
         </div>
         """,
