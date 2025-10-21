@@ -1,0 +1,10 @@
+streamlit
+requests
+datetime
+pyttsx3
+speechrecognition
+threading
+time
+json
+pyperclip
+base64
