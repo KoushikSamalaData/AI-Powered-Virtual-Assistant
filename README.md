@@ -17,6 +17,7 @@ It supports voice input, text-to-speech, theme customization, chat exports, and 
 ✅ User Personalization – Add your name and customize preferences.
 
 🧩 Tech Stack
+
 Component	Technology Used
 Frontend/UI	Streamlit
 Backend AI	OpenRouter API (Mistral 7B Instruct)
@@ -38,13 +39,19 @@ Themes Available
 🍃 Emerald
 
 AI-Powered-Virtual-Assistant/
+
 │
+
 ├── GenAi.py                         # Main Streamlit application
+
 ├── AI_Virtual_Assistant_One_Page_Summary.pdf  # Project summary
+
 ├── requirements.txt                  # Dependencies (to be created)
+
 └── README.md                         # Project documentation
 
 requirements.txt
+
 streamlit
 requests
 pyttsx3
